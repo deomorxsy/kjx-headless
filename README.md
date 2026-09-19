@@ -1,6 +1,8 @@
 ### kjx-headless
 > Setting up a custom headless busybox/LFS distro.
 
+[![kjx-headless](https://zenodo.org/badge/DOI/10.5281/zenodo.20807933.svg)](https://doi.org/10.5281/zenodo.20807933)
+
 
 | **Category** | **CI** |
 |:-------------|:-----------|
