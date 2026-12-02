@@ -22,7 +22,14 @@
 
 Taking up from where [eulab-poc](https://github.com/deomorxsy/eulab-poc) left ;D
 
-This proof-of-concept monorepo gathers concepts from several [1] constrained systems to create a UNIX-like distro, based on the linux kernel with Busybox/LFS. Continuous Integration is applied for infrastructure build automation much like AUFS. Aimed to explore performance and inner workings of virtualized environments.
+This proof-of-concept monorepo gathers concepts
+from several [1] constrained systems to create
+a UNIX-like distro, based on the linux kernel
+with Busybox/LFS.
+Continuous Integration is applied for infrastructure
+build automation much like AUFS.
+Aimed to explore performance and
+inner workings of virtualized environments.
 
 Check the [Gitlab mirror](https://gitlab.com/deomorxsy/kjx-headless) for an example with the platform's CI.
 
@@ -136,28 +143,39 @@ Todo:
 
 ### References
 
-[1] LFS, Sabotage, Alpine, Busybox OS, ALFS, PILFS, Cross Linux from Scratch, Embedded Linux from Scratch, Dragora Linux, Alpine Linux and Void Linux.
+Below are some of the main sources of inspiration,
+but nowhere near the exhaustive list
+at the thesis preprint accompanying
+this software repository. [24]
 
-- [Alpine Wiki](https://wiki.alpinelinux.org/)
-- [Sabotage](https://sabotage-linux.github.io/) && [devsonacid](https://sabotage-linux.neocities.org/blog/)
-- [Buildroot manual](https://buildroot.org/downloads/manual/manual.pdf)
-- [ALFS](https://www.linuxfromscratch.org/alfs/)
-- [Cross Linux from Scratch](https://trac.clfs.org/)
-- [Embedded Linux from Scratch](https://bootlin.com/doc/legacy/elfs/embedded_lfs.pdf)
-- [Dragora Linux Handbook](http://www.dragora.org/download/web-handbook/) || [archive](https://archive.fo/FQekg)
-- [VoidLinux docs](https://docs.voidlinux.org/)
-- [Alpine User Handbook](https://docs.alpinelinux.org/user-handbook/0.1a/index.html)
-- [TinyEmu](https://bellard.org/tinyemu/readme.txt)
-- [Hardened Gentoo](https://wiki.gentoo.org/wiki/Project:Hardened)
-- [Linux From Scratch on the Raspberry Pi](https://intestinate.com/pilfs/about.html)
-- [runit-for-lfs](https://github.com/inthecloud247/runit-for-lfs)
-- [containerd-rootless](https://github.com/containerd/nerdctl/blob/main/extras/rootless/containerd-rootless.sh)
-- [rootless containers initiative](https://rootlesscontaine.rs/)
-- rhatdan's [Podman in Action](https://www.manning.com/books/podman-in-action)
-- hreitz's [qemu-fuse-disk-export script](https://gitlab.com/hreitz/qemu-scripts/-/blob/main/qemu-fuse-disk-export.py)
-- [youki tests!](https://github.com/containers/youki/blob/main/tests/k8s/Dockerfile)
-- guni1192's [cromwell runntime](https://github.com/guni1192/cromwell)
-- innobead's firecracker scripts from [kubefire](https://github.com/innobead/kubefire)
+- [00] [Busybox Operating System](https://busybox.net/)
+- [01] [Alpine Wiki](https://wiki.alpinelinux.org/)
+- [02] [Sabotage](https://sabotage-linux.github.io/) && [devsonacid](https://sabotage-linux.neocities.org/blog/)
+- [03] [Buildroot manual](https://buildroot.org/downloads/manual/manual.pdf)
+- [04] [ALFS: Automated Linux From Scratch](https://www.linuxfromscratch.org/alfs/)
+- [05] [Cross Linux from Scratch](https://trac.clfs.org/)
+- [06] [eLFS: Embedded Linux from Scratch](https://bootlin.com/doc/legacy/elfs/embedded_lfs.pdf)
+- [07] [Dragora Linux Handbook](http://www.dragora.org/download/web-handbook/) || [archive](https://archive.fo/FQekg)
+- [08] [VoidLinux docs](https://docs.voidlinux.org/)
+- [09] [Alpine User Handbook](https://docs.alpinelinux.org/user-handbook/0.1a/index.html)
+- [10] [TinyEmu](https://bellard.org/tinyemu/readme.txt)
+- [11] [Hardened Gentoo](https://wiki.gentoo.org/wiki/Project:Hardened)
+- [12] [pilfs: Linux From Scratch on the Raspberry Pi](https://intestinate.com/pilfs/about.html)
+- [13] [runit-for-lfs](https://github.com/inthecloud247/runit-for-lfs)
+- [14] [containerd-rootless](https://github.com/containerd/nerdctl/blob/main/extras/rootless/containerd-rootless.sh)
+- [15] [rootless containers initiative](https://rootlesscontaine.rs/)
+- [16] rhatdan's [Podman in Action](https://www.manning.com/books/podman-in-action)
+- [17] hreitz's [qemu-fuse-disk-export script](https://gitlab.com/hreitz/qemu-scripts/-/blob/main/qemu-fuse-disk-export.py)
+- [18] [youki tests!](https://github.com/containers/youki/blob/main/tests/k8s/Dockerfile)
+- [19] guni1192's [cromwell runntime](https://github.com/guni1192/cromwell)
+- [20] innobead's firecracker scripts from [kubefire](https://github.com/innobead/kubefire)
+- [21] [LFS: Linux From Scratch](https://www.linuxfromscratch.org/lfs/view/stable/). Accessed on December 13th, 2025.
+- [22] [BLFS: Beyond Linux From Scratch](https://www.linuxfromscratch.org/blfs/downloads/stable/BLFS-BOOK-12.4-nochunks.html). version 12.4.
+- [23] [bpftrace: High-level tracing language for Linux](https://github.com/bpftrace/bpftrace)
+- [24] [Uma proposta de máquina virtual leve para pipelines de CI/CD](https://doi.org/10.5281/zenodo.20769645). deomorxsy. Zenodo. doi: https://doi.org/10.5281/zenodo.20769645
 
 
-PS: THESE INSTRUCTIONS ARE PROVIDED AS-IS AND WITHOUT WARRANTY. ALL USERS ACCEPT FULL RESPONSIBILITY AND LIABILITY IN THE EVENT OF SYSTEM FAILURE, DATA LOSS, OR ANY OTHER FAILURE OR LOSS RESULTING FROM THESE INSTRUCTIONS.
+PS: THESE INSTRUCTIONS ARE PROVIDED AS-IS AND WITHOUT WARRANTY.
+ALL USERS ACCEPT FULL RESPONSIBILITY AND LIABILITY
+IN THE EVENT OF SYSTEM FAILURE, DATA LOSS, OR ANY OTHER
+FAILURE OR LOSS RESULTING FROM THESE INSTRUCTIONS.
