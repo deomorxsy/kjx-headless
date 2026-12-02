@@ -172,8 +172,7 @@ this software repository. [24]
 - [21] [LFS: Linux From Scratch](https://www.linuxfromscratch.org/lfs/view/stable/). Accessed on December 13th, 2025.
 - [22] [BLFS: Beyond Linux From Scratch](https://www.linuxfromscratch.org/blfs/downloads/stable/BLFS-BOOK-12.4-nochunks.html). version 12.4.
 - [23] [bpftrace: High-level tracing language for Linux](https://github.com/bpftrace/bpftrace)
-- [24] [Uma proposta de máquina virtual leve para pipelines de CI/CD](https://doi.org/10.5281/zenodo.20769645). deomorxsy. Zenodo. doi: https://doi.org/10.5281/zenodo.20769645
-
+- [24] deomorxsy, Silva, J., & Serra-Seca-Neto, A. G. (2026). [Uma proposta de máquina virtual leve para pipelines de CI/CD](https://doi.org/10.5281/zenodo.20769645) (Version v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.20769645
 
 PS: THESE INSTRUCTIONS ARE PROVIDED AS-IS AND WITHOUT WARRANTY.
 ALL USERS ACCEPT FULL RESPONSIBILITY AND LIABILITY
